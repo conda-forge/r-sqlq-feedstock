@@ -3,7 +3,7 @@
 
 package:
   name: r-sqlq
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f023c92d5dcfcbb3f73845ffcd13f053cf075d29f749b11692506f7fafcfed84
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
